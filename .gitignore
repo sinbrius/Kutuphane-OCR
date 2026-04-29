@@ -1,0 +1,5 @@
+venv/
+egitim_verisi/
+__pycache__/
+*.pth
+.env
